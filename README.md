@@ -1,7 +1,6 @@
 
 <div align="center">
 
-![Followers](https://img.shields.io/github/followers/G4LCHAN?style=flat&labelColor=7B2CBF&color=F3F0CA)
 
 
 
